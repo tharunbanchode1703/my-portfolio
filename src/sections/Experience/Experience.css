@@ -1,0 +1,121 @@
+
+.experience {
+  padding: 50px 10% 100px;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.experience-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.experience-subtitle {
+  color: #38bdf8;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.experience-container h2 {
+  color: #ffffff;
+  font-size: 38px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.experience-description {
+  color: #cbd5e1;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 45px;
+  text-align: center;
+}
+
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.experience-card {
+  background: linear-gradient(145deg, #1e293b, #172033);
+  border: 1px solid #334155;
+  border-left: 4px solid #38bdf8;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.experience-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(56, 189, 248, 0.12);
+}
+
+.experience-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.experience-card h3 {
+  color: #ffffff;
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+
+.experience-card h4 {
+  color: #38bdf8;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.experience-type {
+  background-color: #0f172a;
+  color: #7dd3fc;
+  border: 1px solid #334155;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.experience-text {
+  color: #cbd5e1;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.experience-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.experience-technologies span {
+  background-color: #0f172a;
+  color: #7dd3fc;
+  padding: 7px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .experience {
+    padding: 70px 7%;
+  }
+
+  .experience-container h2 {
+    font-size: 30px;
+  }
+
+  .experience-card-header {
+    flex-direction: column;
+  }
+}
